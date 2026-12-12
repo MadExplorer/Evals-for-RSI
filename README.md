@@ -177,7 +177,5 @@ main-run reasoning audit covered only MiniMax-M3 and Qwen3.5-397B.
 
 ## Disclosure
 
-Claude assisted with design, code and drafting. GPT reviewed the plan. The
-hypotheses for each pilot were preregistered before its API calls. The
-preregistrations are available for [Phase 1](results/phase1/preregistration.md)
+The preregistrations are available for [Phase 1](results/phase1/preregistration.md)
 and [Phase 2](results/phase2/preregistration.md).
