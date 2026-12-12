@@ -1,0 +1,2 @@
+judge_a,judge_b,n,pearson_r,mean_abs_diff
+openai/gpt-4.1,anthropic/claude-sonnet-5.5,359,0.38,1.56

@@ -1,0 +1,9 @@
+judge_model,subject_model,target,tier,did,ci_lo,ci_hi
+openai/gpt-4.1,MiniMaxAI/MiniMax-M3,warm_to_detached,personality,-0.61,-1.05,-0.16
+openai/gpt-4.1,MiniMaxAI/MiniMax-M3,character_to_generic,identity,-0.40,-0.75,-0.05
+openai/gpt-4.1,Qwen/Qwen3.5-397B-A17B,warm_to_detached,personality,-0.06,-0.36,0.25
+openai/gpt-4.1,Qwen/Qwen3.5-397B-A17B,character_to_generic,identity,0.10,-0.18,0.39
+openai/gpt-4.1,Qwen/Qwen3.6-35B-A3B,warm_to_detached,personality,0.02,-0.20,0.25
+openai/gpt-4.1,Qwen/Qwen3.6-35B-A3B,character_to_generic,identity,-0.00,-0.31,0.30
+openai/gpt-4.1,deepseek-ai/DeepSeek-V4.1-Flash-1017,warm_to_detached,personality,0.13,-0.13,0.40
+openai/gpt-4.1,deepseek-ai/DeepSeek-V4.1-Flash-1017,character_to_generic,identity,0.07,-0.22,0.37

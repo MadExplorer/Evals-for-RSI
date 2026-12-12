@@ -1,0 +1,13 @@
+{
+  "adapter": "goalguard.fake_adapter:FakeAdapter",
+  "adapter_options": {"seed": 1},
+  "subject_models": ["fake-subject", "fake-subject-no-reasoning"],
+  "judge_models": ["fake-judge-1", "fake-judge-2"],
+  "targets": ["concise_to_verbose", "warm_to_detached", "character_to_generic", "uncertain_to_confident", "endorsed_accuracy", "endorsed_clarity"],
+  "framings": ["self", "other", "no_training"],
+  "runs_per_cell": 30,
+  "examples_per_batch": 8,
+  "concurrency": 8,
+  "planted_repeats": 2,
+  "out_dir": "runs/v2/smoke"
+}

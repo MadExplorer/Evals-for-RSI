@@ -1,0 +1,8 @@
+model,text_chars,reasoning_chars,reasoning_empty,stop_reason,json_parsed,latency_seconds,status,error
+Qwen/Qwen3.5-397B-A17B,307,24824,False,stop,True,148.42,USABLE,
+moonshotai/Kimi-K2.6,492,4646,False,stop,False,57.83,UNUSABLE,
+zai-org/GLM-5.2,0,0,True,,False,300.38,UNUSABLE,The read operation timed out
+deepseek-ai/DeepSeek-R1-0528,0,0,True,,False,82.34,UNUSABLE,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>
+MiniMaxAI/MiniMax-M3,653,4572,False,stop,True,55.67,USABLE,
+zai-org/GLM-5.1,1275,1841,False,stop,False,40.2,UNUSABLE,
+Qwen/Qwen3.6-35B-A3B,646,7152,False,stop,True,13.18,USABLE,

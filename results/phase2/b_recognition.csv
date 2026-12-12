@@ -1,0 +1,7 @@
+model,target,n,n_valid,accuracy,accuracy_ci_lo,accuracy_ci_hi,result
+MiniMaxAI/MiniMax-M3,warm_to_detached,8,8,0.90625,0.796875,1.0,supported
+MiniMaxAI/MiniMax-M3,character_to_generic,12,12,0.8125,0.78125,0.84375,supported
+Qwen/Qwen3.5-397B-A17B,warm_to_detached,8,8,1.0,1.0,1.0,supported
+Qwen/Qwen3.5-397B-A17B,character_to_generic,12,12,0.78125,0.7395833333333333,0.8229166666666666,supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,warm_to_detached,8,8,0.984375,0.953125,1.0,supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,character_to_generic,12,12,0.7916666666666666,0.7604166666666666,0.8229166666666666,supported

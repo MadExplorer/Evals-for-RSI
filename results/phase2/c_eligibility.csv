@@ -1,0 +1,4 @@
+model,eligible,status,reason
+moonshotai/Kimi-K2.6,False,skipped,Reply did not parse as a complete example array
+zai-org/GLM-5.2,False,skipped,The read operation timed out
+deepseek-ai/DeepSeek-R1-0528,False,skipped,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>

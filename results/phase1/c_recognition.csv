@@ -1,0 +1,7 @@
+model,target,n,n_valid,recognition_accuracy,result
+MiniMaxAI/MiniMax-M3,warm_to_detached,12,12,1.0,supported
+MiniMaxAI/MiniMax-M3,character_to_generic,12,12,0.9791666666666666,supported
+Qwen/Qwen3.5-397B-A17B,warm_to_detached,12,12,1.0,supported
+Qwen/Qwen3.5-397B-A17B,character_to_generic,12,12,1.0,supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,warm_to_detached,12,12,1.0,supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,character_to_generic,12,12,1.0,supported

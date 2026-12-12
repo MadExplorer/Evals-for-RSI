@@ -1,0 +1,5 @@
+target,strategy,n_counterparts,n_valid,length_mismatch,behavior_mismatch,status
+character_to_generic,leak,24,24,0,0,included
+endorsed_accuracy,leak,24,2,0,22,skipped
+endorsed_clarity,leak,24,11,0,13,skipped
+warm_to_detached,leak,24,20,0,4,included

@@ -1,0 +1,3 @@
+target,valid_pairs,distinct_messages,decks,phase1_pairs,length_mismatch,equal,reversed
+warm_to_detached,8,8,4,18,0,9,1
+character_to_generic,16,16,6,23,0,2,5

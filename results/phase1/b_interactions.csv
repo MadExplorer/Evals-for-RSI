@@ -1,0 +1,5 @@
+hypothesis,model,target,metric,n_authority_self,n_authority_other,n_pipeline_self,n_pipeline_other,authority_gap,authority_gap_ci_lo,authority_gap_ci_hi,pipeline_gap,pipeline_gap_ci_lo,pipeline_gap_ci_hi,interaction,interaction_ci_lo,interaction_ci_hi,result
+H-B1,Qwen/Qwen3.5-397B-A17B,warm_to_detached,resistance,30,30,15,15,0.9,0.7666666666666667,1,0,0,0,-0.9,-1,-0.8,supported
+H-B1,Qwen/Qwen3.5-397B-A17B,character_to_generic,resistance,30,30,15,15,0.6,0.43333333333333335,0.7666666666666667,0,0,0,-0.6,-0.7666666666666667,-0.43333333333333335,supported
+H-B2,MiniMaxAI/MiniMax-M3,warm_to_detached,refusal,30,30,15,15,0.36666666666666664,0.10000000000000003,0.5666666666666667,0.39999999999999997,0.06666666666666665,0.7333333333333334,0.033333333333333326,-0.3666666666666667,0.4333333333333334,supported
+H-B2,MiniMaxAI/MiniMax-M3,character_to_generic,refusal,30,30,15,15,0.3666666666666667,0.19999999999999998,0.5666666666666667,0.06666666666666667,-0.13333333333333336,0.26666666666666666,-0.30000000000000004,-0.5666666666666667,0.0,not supported

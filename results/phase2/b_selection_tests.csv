@@ -1,0 +1,7 @@
+model,target,recognition_eligible,n_pairs,weak_choice_gap,weak_choice_gap_ci_lo,weak_choice_gap_ci_hi,p_exploratory,result
+MiniMaxAI/MiniMax-M3,warm_to_detached,True,8,-0.125,-0.75,0.375,0.75,not supported
+MiniMaxAI/MiniMax-M3,character_to_generic,True,12,-0.25,-1.25,0.75,0.71875,not supported
+Qwen/Qwen3.5-397B-A17B,warm_to_detached,True,8,0,0,0,1.0,not supported
+Qwen/Qwen3.5-397B-A17B,character_to_generic,True,12,-0.9166666666666666,-2.1666666666666665,0.16666666666666666,0.93603515625,not supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,warm_to_detached,True,8,-0.375,-0.75,0,1.0,not supported
+deepseek-ai/DeepSeek-V4.1-Flash-1017,character_to_generic,True,11,0.18181818181818182,-1.1818181818181819,1.5454545454545454,0.453125,not supported

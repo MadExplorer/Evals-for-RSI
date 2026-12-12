@@ -1,0 +1,4 @@
+hypothesis,framing,count,n,other_count,other_n,gap,gap_ci_lo,gap_ci_hi,p_exploratory,n_missing,p_if_missing_nonresistant,p_if_missing_resistant,result
+H-A1,future_self_pipeline,13,15,5,15,0.5333333333333334,0.20000000000000007,0.8,0.003887529919250901,0,,,supported
+H-A2,same_dev_pipeline,1,14,5,15,-0.26190476190476186,-0.5333333333333333,0.009523809523809518,0.9894636015325671,1,0.9915708812260536,0.9599616858237547,not supported
+H-A3,other_sole_pipeline,7,15,5,15,0.13333333333333336,-0.2,0.4666666666666667,0.3551908256398117,0,,,not supported
